@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://bangsinstitute.com/abou-bangura</loc>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://bangsinstitute.com/abou-bangura/images/img_profile.png</image:loc>
+      <image:title>Abou Bangura — Founder, Bangs Institute of Technology</image:title>
+      <image:caption>Official portrait of Abou Bangura, Proprietor and Founder of Bangs Institute of Technology, Old Yundum, The Gambia</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bangsinstitute.com/abou-bangura/images/img_bit_logo.png</image:loc>
+      <image:title>Bangs Institute of Technology Logo</image:title>
+      <image:caption>Official logo of Bangs Institute of Technology (BIT) — Affordable, Convenient and Reliable</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://bangsinstitute.com/abou-bangura/images/img_bit_group.jpg</image:loc>
+      <image:title>BIT 2025 Orientation Cohort</image:title>
+      <image:caption>Bangs Institute of Technology inaugural 2025 cohort on Information Technology</image:caption>
+    </image:image>
+  </url>
+
+</urlset>
